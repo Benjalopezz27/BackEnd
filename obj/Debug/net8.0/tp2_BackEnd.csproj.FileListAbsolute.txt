@@ -1,0 +1,5 @@
+C:\Users\benja\OneDrive\Documentos\.vscode\Desarrollo Back-End\tp2_BackEnd\tp2_BackEnd\obj\Debug\net8.0\tp2_BackEnd.csproj.AssemblyReference.cache
+C:\Users\benja\OneDrive\Documentos\.vscode\Desarrollo Back-End\tp2_BackEnd\tp2_BackEnd\obj\Debug\net8.0\tp2_BackEnd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\benja\OneDrive\Documentos\.vscode\Desarrollo Back-End\tp2_BackEnd\tp2_BackEnd\obj\Debug\net8.0\tp2_BackEnd.AssemblyInfoInputs.cache
+C:\Users\benja\OneDrive\Documentos\.vscode\Desarrollo Back-End\tp2_BackEnd\tp2_BackEnd\obj\Debug\net8.0\tp2_BackEnd.AssemblyInfo.cs
+C:\Users\benja\OneDrive\Documentos\.vscode\Desarrollo Back-End\tp2_BackEnd\tp2_BackEnd\obj\Debug\net8.0\tp2_BackEnd.csproj.CoreCompileInputs.cache

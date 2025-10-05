@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jsDkmK5kxj8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\benja\\OneDrive\\Documentos\\.vscode\\Desarrollo Back-End\\tp2_BackEnd\\tp2_BackEnd\\tp2_BackEnd\\tp2_BackEnd.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\benja\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\benja\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
